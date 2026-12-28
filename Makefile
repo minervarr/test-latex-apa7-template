@@ -1,7 +1,7 @@
 # SPDX-License-Identifier: AGPL-3.0-or-later
-# src_LatexApaSevenTemplate: only build / install / uninstall / clean / package live here.
+# src_LatexApaSevenTemplate: only build / install / uninstall / clean live here.
 # The other original targets need the whole tree and live in test_LatexApaSevenTemplate.
-.PHONY: build clean install uninstall package status ready check-roadmap test lint examples dist
+.PHONY: build clean install uninstall status ready check-roadmap test lint examples dist
 
 # Compile a starter from templates/ (default stu-en; STARTER=man-es etc.). Output: build/ (or $$APAX_OUT).
 STARTER ?= stu-en
@@ -26,10 +26,6 @@ uninstall:
 	@test -n "$(TEXMFHOME)" || { echo "make uninstall: TEXMFHOME is empty"; exit 1; }
 	rm -rf "$(APAX_INSTALL)"
 	@echo "make uninstall: removed $(APAX_INSTALL)"
-
-# Arch package: scripts/build-package.sh (committed + pushed state) -> dist/arch/*.pkg.tar.zst
-package:
-	scripts/build-package.sh
 
 # Targets that live in test_LatexApaSevenTemplate (they need the united tree: tests/, docs/, ROADMAP.tex...).
 status ready check-roadmap test lint examples dist:

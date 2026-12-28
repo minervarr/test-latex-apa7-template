@@ -1,6 +1,0 @@
-# makepkg output
-src/
-pkg/
-apa7x/
-*.pkg.tar.*
-*.log

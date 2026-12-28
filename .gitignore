@@ -23,3 +23,9 @@ __pycache__/
 compile_commands.json
 .cache/
 .clangd
+
+# makepkg output
+packaging/arch/pkg/
+packaging/arch/src/
+packaging/arch/apa7x/
+*.pkg.tar.*

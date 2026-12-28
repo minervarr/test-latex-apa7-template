@@ -1,0 +1,21 @@
+% SPDX-License-Identifier: AGPL-3.0-or-later
+% R-TABLE-4: every heading centers itself (apatable).
+\DocumentMetadata{lang=en, pdfstandard=ua-2, tagging=on}
+\expandafter\def\csname apax@testmode\endcsname{}
+\documentclass[mode=stu,lang=en]{apa7x}
+\begin{document}
+\begin{apatable}{Automatic Headings}{tab:h}
+  \begin{tabular}{@{}llL{1.5in}rr@{}}
+    \toprule
+     &  &  & \multicolumn{2}{l@{}}{Span} \\
+    \cmidrule(l){4-5}
+    Mid & Tag & Cap & Num & Pct \\
+    \midrule
+    Interventiongroup & Measurementlabel & Description & 1000000000 & 2000000000 \\
+    Short & Brief & Text & 3 & 4 \\
+    \midrule
+    Total & All & None & 5 & 6 \\
+    \bottomrule
+  \end{tabular}
+\end{apatable}
+\end{document}

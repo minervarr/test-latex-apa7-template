@@ -1,0 +1,21 @@
+% SPDX-License-Identifier: AGPL-3.0-or-later
+% R-TABLE-4: every heading centers itself (apalongtable).
+\DocumentMetadata{lang=en, pdfstandard=ua-2, tagging=on}
+\expandafter\def\csname apax@testmode\endcsname{}
+\documentclass[mode=stu,lang=en]{apa7x}
+\begin{document}
+\begin{apalongtable}{@{}llL{1.5in}rr@{}}{Automatic Long Headings}{tab:hl}
+    \toprule
+     &  &  & \multicolumn{2}{l@{}}{Span} \\
+    \cmidrule(l){4-5}
+    Mid & Tag & Cap & Num & Pct \\
+    \midrule
+    \endhead
+    \bottomrule
+    \endfoot
+    Interventiongroup & Measurementlabel & Description & 1000000000 & 2000000000 \\
+    Short & Brief & Text & 3 & 4 \\
+    \midrule
+    Total & All & None & 5 & 6 \\
+\end{apalongtable}
+\end{document}

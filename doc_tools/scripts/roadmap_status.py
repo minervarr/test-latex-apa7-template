@@ -17,7 +17,10 @@ import re
 import sys
 
 ROOT = pathlib.Path(__file__).resolve().parent.parent
-TASKS = ROOT / "tasks"
+# The tasks live in the sibling doc_ repository; the staging tree of test_ has them next to doc_tools.
+TASKS = next((p for p in (ROOT / "tasks", ROOT.parent / "tasks",
+                          ROOT.parent.parent / "doc_LatexApaSevenTemplate" / "tasks") if p.is_dir()),
+             ROOT / "tasks")
 
 
 def parse(path):

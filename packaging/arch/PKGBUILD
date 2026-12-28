@@ -10,7 +10,7 @@
 #   /usr/bin/apa7x-new-paper                    copies a starter into a new folder
 #
 #   cd packaging/arch && makepkg -si            # build from GitHub main and install
-#   APA7X_LOCAL_SRC=$PWD/../.. makepkg -si      # build from the local checkout (committed state only)
+#   APA7X_LOCAL_SRC=$(realpath ../../../src_LatexApaSevenTemplate) makepkg -si   # local commits only
 #
 # Like Matrix_Player's PKGBUILD, it builds committed code: commit (and push, for the
 # GitHub source) first. Uncommitted edits are not packaged.
